@@ -1,0 +1,134 @@
+.saleall-container {
+  max-width: 1300px;
+  margin: 20px auto;
+  padding: 15px 2cm;
+  background-color: #e6f2e6;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.saleall-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #2e7d32;
+}
+
+.saleall-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); /* nhỏ hơn */
+  gap: 24px; /* tăng khoảng cách */
+  justify-content: center;
+}
+
+.saleall-product-card {
+  height: 300px; /* tăng chiều cao */
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 10px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 8px #ccc;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+}
+
+.saleall-product-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.product-name {
+  font-size: 14px;
+  margin: 6px 0;
+  text-align: center;
+  font-weight: 600;
+}
+
+.prices {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.new-price {
+  color: #e53935;
+  font-weight: bold;
+}
+
+.discount-percent {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background-color: red;
+  color: white;
+  font-size: 11px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+  line-height: 1;
+  min-width: 36px;
+  text-align: center;
+}
+
+.product-buttons {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+  border-radius: 6px;
+  gap: 0;
+  box-shadow: 0 0 5px rgba(58, 128, 58, 0.3);
+  overflow: hidden;
+}
+
+.product-buttons button {
+  font-size: 0.75rem;
+  padding: 5px 10px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 50%;
+  border-radius: 0;
+}
+
+.product-buttons button:first-child {
+  background-color: #4caf50;
+  color: white;
+  border-top-left-radius: 6px;
+  border-bottom-left-radius: 6px;
+}
+
+.product-buttons button:first-child:hover {
+  background-color: #388e3c;
+}
+
+.product-buttons button:last-child {
+  background-color: #81c784;
+  color: white;
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+}
+
+.product-buttons button:last-child:hover {
+  background-color: #a6afa6;
+}

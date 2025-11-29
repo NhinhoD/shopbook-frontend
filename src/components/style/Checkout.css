@@ -1,0 +1,154 @@
+/* ==================== Layout tổng ==================== */
+.checkout-section {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.checkout-section-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #1e5631;
+}
+
+/* ==================== Input Group ==================== */
+.checkout-input-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.checkout-input {
+  flex: 1 1 200px;
+  min-width: 200px;
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  font-size: 16px;
+  background-color: #fff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.checkout-input:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 0 3px rgba(40, 167, 69, 0.15);
+  outline: none;
+}
+
+.checkout-input:hover {
+  border-color: #28a745;
+}
+
+/* ==================== Radio buttons ==================== */
+.checkout-section label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.checkout-section input[type="radio"] {
+  accent-color: #28a745;
+  transform: scale(1.2);
+  margin-top: -1px;
+}
+
+/* ==================== Footer và giảm giá ==================== */
+.checkout-footer {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  padding-top: 15px;
+  border-top: 1px dashed #ccc;
+}
+
+.discount-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.discount-input {
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  min-width: 220px;
+  font-size: 16px;
+  background-color: #fff;
+}
+
+.total-bill {
+  text-align: right;
+  font-size: 20px;
+  font-weight: bold;
+  color: #0a7431;
+}
+
+/* ==================== Nút đặt hàng ==================== */
+.btn-success {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+/* ==================== QR Code & Bank ==================== */
+.qr-code-container,
+.bank-selection {
+  margin-top: 15px;
+  padding: 15px;
+  border: 1px solid #80bdff;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.qr-code-container img {
+  display: block;
+  margin: 0 auto;
+}
+
+/* ==================== Responsive ==================== */
+@media (max-width: 768px) {
+  .checkout-input-group {
+    flex-direction: column;
+  }
+
+  .checkout-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .discount-input {
+    width: 100%;
+  }
+
+  .total-bill {
+    text-align: left;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .btn-success {
+    width: 100%;
+    margin-top: 10px;
+  }
+}

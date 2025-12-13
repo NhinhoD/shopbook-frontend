@@ -6,7 +6,7 @@ export default defineConfig(({ command }) => ({
   build: {
     outDir: "dist",
   },
-  base: "/", // ✳️ QUAN TRỌNG để router không lỗi khi F5
+  base: "/", //  QUAN TRỌNG để router không lỗi khi F5
   preview: {
     port: process.env.PORT || 4173,
     host: true,

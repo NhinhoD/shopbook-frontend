@@ -12,7 +12,7 @@ const PaymentSuccess = () => {
       navigate("/"); // Quay về trang chủ sau 1 giây
     }, 3000);
     return () => clearTimeout(timeout);
-  }, []);
+  }, [navigate]);
 
   return (
     <div className="flex flex-col items-center justify-center h-screen bg-green-50 text-center">

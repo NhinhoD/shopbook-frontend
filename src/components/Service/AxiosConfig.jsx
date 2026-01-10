@@ -7,7 +7,7 @@ const API_BASE_URL = "https://c7-datn-shopbook.onrender.com/api";
 // Tạo instance axios với cấu hình mặc định
 const apiClient = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 30000,
+  timeout: 60000,
   headers: {
     "Content-Type": "application/json",
   },

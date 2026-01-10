@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { tokenUtils } from "../components/Cookie/tokenUtils";
-import apiClient from "../components/Service/AxiosConfig"; // ✅ Import apiClient nếu bạn chưa có
+import apiClient from "../components/Service/AxiosConfig"; // Import apiClient nếu bạn chưa có
 
 const OAuthCallback = () => {
   const navigate = useNavigate();

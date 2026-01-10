@@ -9,7 +9,7 @@ const PaymentSuccess = () => {
 
   useEffect(() => {
     const timeout = setTimeout(() => {
-      navigate("/"); // Quay về trang chủ sau 1 giây
+      navigate("/");
     }, 3000);
     return () => clearTimeout(timeout);
   }, [navigate]);
@@ -23,7 +23,9 @@ const PaymentSuccess = () => {
           Mã đơn hàng: <span className="font-semibold">{orderId}</span>
         </p>
       )}
-      <p className="text-gray-600">Bạn sẽ được chuyển về trang chủ trong giây lát...</p>
+      <p className="text-gray-600">
+        Bạn sẽ được chuyển về trang chủ trong giây lát...
+      </p>
     </div>
   );
 };
